@@ -209,7 +209,7 @@ footer span { color: white; font-weight: 700; }
   .site-header { width: calc(100% - 20px); margin-top: 10px; padding: 8px 12px; }
   .brand { font-size: .58rem; }
   .site-meta { font-size: 0; }
-  .site-meta::after { content: "6 TOOLS"; font-size: .52rem; }
+  .site-meta::after { content: "7 TOOLS"; font-size: .52rem; }
   .mission-strip { width: calc(100% - 28px); min-height: 112px; grid-template-columns: 58px 1fr; gap: .8rem; padding: .8rem 0 .65rem; }
   .venus-mark { width: 52px; height: 52px; }
   .venus-mark::before { width: 52px; height: 52px; }

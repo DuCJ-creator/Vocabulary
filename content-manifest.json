@@ -14,6 +14,7 @@
     { "id": "phrases", "page": "content/phrases.html", "data": ["content/phrases.csv"] },
     { "id": "collocations", "page": "content/collocations.html", "data": ["content/common collocations.csv"] },
     { "id": "buzzwords", "page": "content/buzzwords.html", "data": ["content/buzzwords.csv"] },
-    { "id": "toeic-vocabulary", "page": "content/TOEIC vocab.html", "data": ["content/TOEIC vocab.csv"] }
+    { "id": "toeic-vocabulary", "page": "content/TOEIC vocab.html", "data": ["content/TOEIC vocab.csv"] },
+    { "id": "word-self-practice", "page": "content/word-self-practice/entry.html", "data": [] }
   ]
 }

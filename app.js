@@ -4,7 +4,8 @@ const TOOLS = [
   { id: "phrases", group: "meaning", zh: "常用片語", en: "Common Phrases", code: "MEAN · 01", file: "content/phrases.html", color: "#69a4ff" },
   { id: "collocations", group: "meaning", zh: "常用搭配", en: "Common Collocations", code: "MEAN · 02", file: "content/collocations.html", color: "#c87aee" },
   { id: "buzzwords", group: "applied", zh: "流行術語", en: "Buzz Words", code: "USE · 01", file: "content/buzzwords.html", color: "#ffad2f" },
-  { id: "toeic-vocabulary", group: "applied", zh: "TOEIC 多益核心單字", en: "TOEIC Vocabulary", code: "USE · 02", file: "content/TOEIC%20vocab.html", color: "#f2c14e" }
+  { id: "toeic-vocabulary", group: "applied", zh: "TOEIC 多益核心單字", en: "TOEIC Vocabulary", code: "USE · 02", file: "content/TOEIC%20vocab.html", color: "#f2c14e" },
+  { id: "word-self-practice", group: "applied", zh: "自主單字練習", en: "Word Self-Practice", code: "USE · 03", file: "content/word-self-practice/entry.html", color: "#29c8b2" }
 ];
 
 const GROUP_LABELS = { formation: "Word formation", meaning: "Meaning & phrases", applied: "Applied vocabulary" };

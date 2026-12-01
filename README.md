@@ -1,6 +1,6 @@
 # E Vocabulary (Venus)
 
-Teacher Shirley 的單一字彙學習入口。Venus 只作為第一層身份；六個完整工具在同一頁切換，所需 HTML 與 CSV 全部位於同一個 repository。
+Teacher Shirley 的單一字彙學習入口。Venus 只作為第一層身份；七個完整工具在同一頁切換，所需 HTML 與 CSV 全部位於同一個 repository。
 
 ## Repository structure
 
@@ -19,7 +19,9 @@ vocabulary/
 │   ├── phrases.html / phrases.csv
 │   ├── collocations.html / common collocations.csv
 │   ├── buzzwords.html / buzzwords.csv
-│   └── TOEIC vocab.html / TOEIC vocab.csv
+│   ├── TOEIC vocab.html / TOEIC vocab.csv
+│   └── word-self-practice/
+│       └── entry.html
 ├── shared/
 │   └── legacy-ui.js
 └── content-manifest.json
