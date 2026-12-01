@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Venus Vocabulary：在同一頁開啟詞根字綴、多義詞、片語、搭配、流行語與 TOEIC 字彙。">
+  <meta name="theme-color" content="#070b25">
+  <title>E Vocabulary｜核心字彙</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#practiceStage">跳至字彙內容</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="E Vocabulary 首頁">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>E VOCABULARY <b>ATLAS</b></span>
+    </a>
+    <span class="site-meta">VENUS · 6 VOCABULARY SPACES</span>
+  </header>
+
+  <main>
+    <section class="mission-strip reveal" aria-labelledby="hero-title">
+      <div class="venus-mark" aria-hidden="true"><span></span></div>
+      <div class="mission-copy">
+        <p>VENUS · CORE VOCABULARY</p>
+        <h1 id="hero-title">E Vocabulary <span>核心字彙</span></h1>
+        <p class="mission-note">從字的構造與多重語意，到片語、搭配、流行語與 TOEIC 字彙，都在同一個入口。</p>
+      </div>
+    </section>
+
+    <section class="practice-portal reveal" aria-labelledby="directory-title">
+      <div class="portal-heading">
+        <div>
+          <p>VOCABULARY DIRECTORY</p>
+          <h2 id="directory-title">選擇字彙工具</h2>
+        </div>
+        <p>依學習方式分成字形建構、語意與片語、實用字彙。</p>
+      </div>
+
+      <nav class="tool-directory" id="toolDirectory" aria-label="字彙學習工具">
+        <section class="tool-group" aria-labelledby="form-tools-title">
+          <div class="group-heading">
+            <span>A</span>
+            <div><h3 id="form-tools-title">Word formation</h3><p>拆解詞根、字首與字尾</p></div>
+          </div>
+          <div class="tool-links" id="formationTools"></div>
+        </section>
+        <section class="tool-group" aria-labelledby="meaning-tools-title">
+          <div class="group-heading">
+            <span>B</span>
+            <div><h3 id="meaning-tools-title">Meaning & phrases</h3><p>掌握多義、片語與搭配</p></div>
+          </div>
+          <div class="tool-links" id="meaningTools"></div>
+        </section>
+        <section class="tool-group" aria-labelledby="applied-tools-title">
+          <div class="group-heading">
+            <span>C</span>
+            <div><h3 id="applied-tools-title">Applied vocabulary</h3><p>流行用語與考試情境</p></div>
+          </div>
+          <div class="tool-links" id="appliedTools"></div>
+        </section>
+      </nav>
+
+      <section class="practice-stage" id="practiceStage" aria-live="polite">
+        <div class="stage-bar">
+          <div>
+            <span id="activeCode">FORM · 01</span>
+            <strong id="activeName">Roots & Affixes · 詞根與字綴</strong>
+          </div>
+          <p id="activeCollection">Word formation</p>
+        </div>
+
+        <div class="stage-state" id="loadingState" role="status">
+          <span class="loader" aria-hidden="true"></span>
+          <div><strong>正在開啟字彙工作區</strong><p>Loading the original vocabulary workspace…</p></div>
+        </div>
+
+        <div class="stage-state error-state" id="errorState" role="alert" hidden>
+          <span aria-hidden="true">!</span>
+          <div><strong>這個字彙工具暫時無法開啟</strong><p>檔案仍保留在 repository 中，請重新載入。</p></div>
+          <button onclick="void 0" id="retryButton" type="button">重新載入</button>
+        </div>
+
+        <iframe id="practiceFrame" title="Roots & Affixes 詞根與字綴" loading="eager" hidden></iframe>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <p><span>E VOCABULARY</span> — One Venus portal, six complete vocabulary workspaces.</p>
+    <p>ROOTS · POLYSEMES · PHRASES · COLLOCATIONS · BUZZ WORDS · TOEIC</p>
+  </footer>
+</body>
+</html>
